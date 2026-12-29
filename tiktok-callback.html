@@ -7,7 +7,7 @@
 (function(){
   var q = window.location.search;
   if (!q || q.indexOf("state=") < 0) { document.getElementById("msg").textContent = "Nothing to do here."; return; }
-  window.location.replace("http://localhost:8723/callback" + q);
+  window.location.replace("http://127.0.0.1:8723/callback" + q);
   setTimeout(function(){
     document.getElementById("msg").textContent = "If nothing happened, the Tank Simulator Poster sign-in tool is not running on this computer. Start it again with: python auth.py tiktok";
   }, 4000);
